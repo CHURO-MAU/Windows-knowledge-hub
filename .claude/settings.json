@@ -22,8 +22,7 @@
       "Read(id_rsa)",
       "Read(id_ed25519)",
       "Bash(psql *)",
-      "Bash(mysql *)",
-      "Bash(npm *)"
+      "Bash(mysql *)"
     ]
   }
 }
