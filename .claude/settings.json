@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**/*.md)",
+      "Read(**/*.txt)",
+      "Read(**/*.docx)",
+      "Read(**/*.pdf)",
+      "Read(**/*.py)",
+      "Write(**/*.md)",
+      "Write(**/*.txt)",
+      "Write(**/*.py)",
+      "Bash(python scripts/*.py)"
+    ],
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(rm -rf *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(nc *)",
+      "Read(.env*)",
+      "Write(.env*)",
+      "Read(id_rsa)",
+      "Read(id_ed25519)",
+      "Bash(psql *)",
+      "Bash(mysql *)",
+      "Bash(npm *)"
+    ]
+  }
+}

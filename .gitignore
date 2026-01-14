@@ -35,3 +35,8 @@ Thumbs.db
 *.swo
 .idea/
 .vscode/
+
+# ===========================================
+# Claude Code
+# ===========================================
+.claude/settings.local.json
