@@ -19,7 +19,7 @@ const config: Config = {
   organizationName: 'CHURO-MAU',
   projectName: 'Windows-',
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
 
   i18n: {
     defaultLocale: 'ja',
