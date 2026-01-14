@@ -29,27 +29,53 @@ Teamsチャット履歴、SharePoint録画、Slackチャンネルなどの非構
 
 ```
 .
-├── README.md                # プロジェクト概要（本ファイル）
-├── .gitignore               # Git除外設定
+├── README.md                    # プロジェクト概要（本ファイル）
+├── CLAUDE.md                    # Claude Code用の指示ファイル
+├── .gitignore                   # Git除外設定
+│
+├── .claude/
+│   └── settings.json            # Claude Code 権限設定（チーム共有）
+│
 ├── .github/
-│   └── workflows/           # GitHub Actions設定
-├── docs/                    # 公開用ドキュメント（Docusaurusコンテンツ）
-│   ├── power-platform/      # Power Platform関連
-│   ├── copilot/             # Copilot関連
-│   └── vba/                 # VBA関連
-├── scripts/                 # Pythonスクリプト（マスク処理等）
-├── prompts/                 # AI要約用プロンプト
-├── raw-data/               # 生データ格納（※Git管理外）
-└── processed-data/         # マスク処理済みデータ（※Git管理外）
+│   └── workflows/
+│       └── deploy.yml           # GitHub Pages 自動デプロイ設定
+│
+├── website/                     # Docusaurus サイト
+│   ├── docusaurus.config.ts     # サイト設定
+│   ├── package.json
+│   ├── docs/                    # 公開用ドキュメント
+│   │   ├── intro.md             # トップページ
+│   │   ├── power-platform/      # Power Platform関連
+│   │   ├── copilot/             # Copilot関連
+│   │   └── vba/                 # VBA関連
+│   └── src/                     # カスタムコンポーネント等
+│
+├── docs/                        # プロジェクト関連ドキュメント
+│   ├── prototype-presentation.md    # プロトタイプ説明資料
+│   └── internal-access-proposal.md  # 社内限定アクセス化提案
+│
+├── scripts/                     # Pythonスクリプト
+│   ├── README.md                # スクリプト使用方法
+│   └── mask_sensitive_data.py   # 機密情報マスク処理
+│
+├── prompts/                     # AI要約用プロンプト
+│   └── summarize-chat.md        # チャット→記事変換テンプレート
+│
+├── raw-data/                    # 生データ格納（※Git管理外）
+└── processed-data/              # マスク処理済みデータ（※Git管理外）
 ```
 
 ### 各ディレクトリの用途
 
 | ディレクトリ | 用途 | Git管理 |
 |-------------|------|---------|
-| `docs/` | Docusaurusで公開するMarkdownドキュメント | ○ |
+| `website/` | Docusaurusサイト本体 | ○ |
+| `website/docs/` | 公開用ナレッジドキュメント | ○ |
+| `docs/` | プロジェクト関連ドキュメント（提案資料等） | ○ |
 | `scripts/` | マスク処理・データ変換用Pythonスクリプト | ○ |
 | `prompts/` | AI要約・構造化用のプロンプトテンプレート | ○ |
+| `.claude/` | Claude Code 権限設定 | ○ |
+| `.github/workflows/` | GitHub Actions 設定 | ○ |
 | `raw-data/` | Teams/Slack等から取得した生データ | ✗ |
 | `processed-data/` | マスク処理後の中間データ | ✗ |
 
