@@ -23,7 +23,7 @@ Teamsチャット履歴、SharePoint録画、Slackチャンネルなどの非構
     * *完成後:* Organizationへ移管予定。
 * **Documentation:** Docusaurus (Markdownベースの静的サイトジェネレーター).
 * **Deployment:** GitHub Actions -> GitHub Pages (予定).
-* **Dev Environment:** AI統合開発環境 (Antigravity), Claude Code (CLI).
+* **Dev Environment:** VSCode, Claude Code (CLI).
 
 ## 4. ディレクトリ構成
 
@@ -165,7 +165,7 @@ processed-data/     # マスク処理済み中間データ
 
 ### 7.5 Claude Code 権限設定
 
-本プロジェクトでは、Claude Code（CLI）の操作範囲を `.claude/settings.local.json` で制限している。
+本プロジェクトでは、Claude Code（CLI）の操作範囲を `.claude/settings.json` で制限している。
 
 #### 許可されている操作（allow）
 
@@ -185,7 +185,7 @@ processed-data/     # マスク処理済み中間データ
 | 外部通信 | `curl`, `wget`, `nc` | 不正な外部通信の防止 |
 | 機密情報 | `.env*`, `id_rsa`, `id_ed25519` | APIキー・SSH鍵等の漏洩防止 |
 | DB操作 | `psql`, `mysql` | データベースへの直接操作の防止 |
-| パッケージ操作 | `npm` | 不要な依存関係変更の防止 |
+| 生データ | `raw-data/**` | 機密情報を含む生データへの直接アクセス防止 |
 
 #### 設定ファイルの場所
 
