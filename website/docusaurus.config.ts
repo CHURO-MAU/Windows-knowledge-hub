@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Windows Tool Knowledge Base',
+  title: 'Windows Knowledge Hub Project',
   tagline: 'Power Platform / Copilot / VBA のナレッジ集',
   favicon: 'img/favicon.ico',
 
@@ -52,7 +52,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Windows Tool KB',
+      title: 'Windows Knowledge Hub',
       logo: {
         alt: 'Site Logo',
         src: 'img/logo.svg',
@@ -110,7 +110,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Windows Tool Knowledge Base`,
+      copyright: `Copyright © ${new Date().getFullYear()} Windows Knowledge Hub Project`,
     },
 
     prism: {

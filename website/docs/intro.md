@@ -3,7 +3,7 @@ sidebar_position: 1
 slug: /
 ---
 
-# Windows Tool Knowledge Base
+# Windows Knowledge Hub Project
 
 Power Platform / Copilot / VBA に関する社内ナレッジ集です。
 

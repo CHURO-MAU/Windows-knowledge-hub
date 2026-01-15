@@ -1,4 +1,4 @@
-# Windows Tool Knowledge Base - プロトタイプ説明資料
+# Windows Knowledge Hub Project - プロトタイプ説明資料
 
 ## 1. プロジェクト概要
 

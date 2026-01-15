@@ -1,4 +1,4 @@
-# Windows Tool Knowledge Base Project
+# Windows Knowledge Hub Project
 
 ## 1. プロジェクト概要
 Windows関連ツール（Power Platform, Copilot, VBA）に関する社内ナレッジを収集・資産化するためのプロジェクト。
