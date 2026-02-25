@@ -17,7 +17,7 @@ const config: Config = {
   baseUrl: '/Windows-knowledge-hub/',
 
   organizationName: 'CHURO-MAU',
-  projectName: 'Windows-',
+  projectName: 'Windows-knowledge-hub',
 
   onBrokenLinks: 'warn',
 
@@ -35,7 +35,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/CHURO-MAU/Windows-knowledge-hub/tree/main/website/',
         },
         blog: false,
         theme: {
@@ -65,7 +65,7 @@ const config: Config = {
           label: 'ドキュメント',
         },
         {
-          href: 'https://github.com/CHURO-MAU/Windows-',
+          href: 'https://github.com/CHURO-MAU/Windows-knowledge-hub',
           label: 'GitHub',
           position: 'right',
         },
@@ -105,7 +105,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/CHURO-MAU/Windows-',
+              href: 'https://github.com/CHURO-MAU/Windows-knowledge-hub',
             },
           ],
         },

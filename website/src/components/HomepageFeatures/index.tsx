@@ -24,7 +24,7 @@ const FeatureList: FeatureItem[] = [
         ローコードでビジネス自動化。Power Apps、Power Automate、Power BI を使ったフロー設計のノウハウ集。
       </>
     ),
-    href: '/docs/intro',
+    href: '/docs/category/power-platform',
   },
   {
     title: 'Copilot',
@@ -38,7 +38,7 @@ const FeatureList: FeatureItem[] = [
         AI アシスタントを最大限に活用するプロンプト集と実践 Tips。業務効率を劇的に向上させる使い方を紹介。
       </>
     ),
-    href: '/docs/intro',
+    href: '/docs/category/copilot',
   },
   {
     title: 'VBA',
@@ -53,7 +53,7 @@ const FeatureList: FeatureItem[] = [
         Excel マクロと Office VBA の実践サンプルとトラブルシューティング。自動化で作業時間を大幅削減。
       </>
     ),
-    href: '/docs/intro',
+    href: '/docs/category/vba',
   },
 ];
 
