@@ -30,6 +30,12 @@ Microsoft Copilot は、AI を活用して業務効率を向上させるアシ�
 - 生成された内容は必ず人間がレビューする
 :::
 
+## ライセンスの確認方法
+
+[マイアカウントページ](https://portal.office.com/account?ServiceID=LanguageItem#subscriptions) にアクセスし、「サブスクリプション」タブから割り当てられているライセンスを確認できます。
+
+![ライセンス確認画面](./img/license-confirmation.png)
+
 ## 関連ドキュメント
 
 - [プロンプト例集](./prompt-examples)
