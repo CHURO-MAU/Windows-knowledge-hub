@@ -53,10 +53,6 @@ const config: Config = {
     },
     navbar: {
       title: 'Windows Knowledge Hub',
-      logo: {
-        alt: 'Site Logo',
-        src: 'img/logo.svg',
-      },
       items: [
         {
           type: 'docSidebar',
