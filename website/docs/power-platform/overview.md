@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: Power Apps・Power Automate・Power BI の概要と社内での主な活用シーンをまとめています。
 ---
 
 # Power Platform 概要

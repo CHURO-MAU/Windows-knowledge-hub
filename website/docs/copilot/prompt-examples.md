@@ -1,5 +1,6 @@
 ---
 sidebar_position: 2
+description: Word・Excel・Teams での具体的なプロンプト例と、効果的な指示文を書くコツを紹介します。
 ---
 
 # プロンプト例集

@@ -1,5 +1,6 @@
 ---
 sidebar_position: 2
+description: 最終行取得・高速化・配列処理など、Excel VBA の頻出パターンとトラブルシューティングを掲載しています。
 ---
 
 # Excel マクロ Tips

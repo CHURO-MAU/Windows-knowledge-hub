@@ -1,5 +1,6 @@
 ---
 sidebar_position: 2
+description: メール通知・SharePoint 更新など、よく使うフローパターンとトラブルシューティングをまとめています。
 ---
 
 # Power Automate Tips

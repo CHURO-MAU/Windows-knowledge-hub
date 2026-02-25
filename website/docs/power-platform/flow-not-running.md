@@ -1,5 +1,6 @@
 ---
 sidebar_position: 3
+description: 接続の有効期限切れによるフロー停止の原因・解決手順と、再発防止策を解説します。
 tags: [Power Automate, SharePoint, Teams, トラブルシューティング, 接続]
 ---
 

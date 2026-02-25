@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: Excel・Access・Word VBA の概要と、Power Automate との使い分けの指針をまとめています。
 ---
 
 # VBA 概要

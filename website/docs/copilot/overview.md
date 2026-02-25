@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: Microsoft 365 Copilot・GitHub Copilot の種類と社内での活用シーン、利用上の注意をまとめています。
 ---
 
 # Copilot 概要
