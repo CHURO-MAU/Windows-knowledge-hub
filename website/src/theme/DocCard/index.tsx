@@ -72,9 +72,7 @@ function CardLayout({
         {title}
       </Heading>
       {description && (
-        <p
-          className={clsx('text--truncate', styles.cardDescription)}
-          title={description}>
+        <p className={styles.cardDescription}>
           {description}
         </p>
       )}
