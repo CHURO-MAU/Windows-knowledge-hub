@@ -2,3 +2,58 @@
  * CSS files with the .module.css suffix will be treated as CSS modules
  * and scoped locally.
  */
+
+.intro {
+  padding: 3rem 0 2.5rem;
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+  background-color: var(--ifm-background-color);
+}
+
+.introLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.introTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ifm-font-color-base);
+  margin-bottom: 0.75rem;
+  max-width: 600px;
+}
+
+.introDescription {
+  font-size: 1rem;
+  color: var(--ifm-font-color-secondary);
+  line-height: 1.7;
+  max-width: 520px;
+  margin-bottom: 1.5rem;
+}
+
+.introLink {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.introLink:hover {
+  color: var(--ifm-color-primary-dark);
+  text-decoration: none;
+}
+
+@media screen and (max-width: 996px) {
+  .intro {
+    padding: 2rem 0 1.75rem;
+  }
+
+  .introTitle {
+    font-size: 1.5rem;
+  }
+}
