@@ -26,6 +26,19 @@ const config: Config = {
     locales: ['ja'],
   },
 
+  plugins: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['ja', 'en'],
+        indexBlog: false,
+        docsRouteBasePath: '/docs',
+        searchResultLimits: 8,
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',
