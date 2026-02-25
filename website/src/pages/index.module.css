@@ -4,15 +4,46 @@
  */
 
 .heroBanner {
-  padding: 4rem 0;
+  padding: 5rem 0 4rem;
   text-align: center;
   position: relative;
   overflow: hidden;
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(99, 91, 255, 0.12) 0%, transparent 70%),
+              #FFFFFF;
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+[data-theme='dark'] .heroBanner {
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(155, 149, 255, 0.15) 0%, transparent 70%),
+              var(--ifm-background-color);
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ifm-font-color-base);
+  margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  color: var(--ifm-font-color-secondary);
+  margin-bottom: 2rem;
+  font-weight: 400;
 }
 
 @media screen and (max-width: 996px) {
   .heroBanner {
-    padding: 2rem;
+    padding: 3rem 1.5rem;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
   }
 }
 

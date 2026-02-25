@@ -4,27 +4,121 @@
  * work well for content-centric websites.
  */
 
+/* Inter font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #635BFF;
+  --ifm-color-primary-dark: #4f46e5;
+  --ifm-color-primary-darker: #4338ca;
+  --ifm-color-primary-darkest: #3730a3;
+  --ifm-color-primary-light: #7c75ff;
+  --ifm-color-primary-lighter: #908aff;
+  --ifm-color-primary-lightest: #b5b2ff;
+  --ifm-font-color-base: #0A2540;
+  --ifm-font-color-secondary: #425466;
+  --ifm-background-color: #FFFFFF;
+  --ifm-background-surface-color: #F6F9FC;
+  --ifm-toc-border-color: #E6EBF1;
   --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-navbar-background-color: #FFFFFF;
+  --ifm-navbar-shadow: none;
+  --ifm-footer-background-color: #0A2540;
+  --ifm-footer-color: #FFFFFF;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-color-primary: #9B95FF;
+  --ifm-color-primary-dark: #7c75ff;
+  --ifm-color-primary-darker: #635BFF;
+  --ifm-color-primary-darkest: #4f46e5;
+  --ifm-color-primary-light: #b5b2ff;
+  --ifm-color-primary-lighter: #c8c6ff;
+  --ifm-color-primary-lightest: #dddcff;
+  --ifm-font-color-base: #E6EBF1;
+  --ifm-font-color-secondary: #a8b4c4;
+  --ifm-background-color: #0A2540;
+  --ifm-background-surface-color: #0d2d4d;
+  --ifm-toc-border-color: #1e3a5f;
+  --ifm-navbar-background-color: #0A2540;
+  --ifm-footer-background-color: #071b30;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Global font family */
+body {
+  font-family: var(--ifm-font-family-base);
+  color: var(--ifm-font-color-base);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+/* Navbar: white background, no shadow, bottom border */
+.navbar {
+  background-color: var(--ifm-navbar-background-color);
+  box-shadow: none;
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+[data-theme='dark'] .navbar {
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+/* Sidebar: active link in purple, hover with light purple background */
+.menu__link--active {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}
+
+.menu__link:hover {
+  background-color: rgba(99, 91, 255, 0.08);
+  color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .menu__link:hover {
+  background-color: rgba(155, 149, 255, 0.12);
+}
+
+/* Buttons: Stripe-style with animation */
+.button {
+  font-family: var(--ifm-font-family-base);
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.button--primary {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #FFFFFF;
+}
+
+.button--primary:hover {
+  background-color: var(--ifm-color-primary-dark);
+  border-color: var(--ifm-color-primary-dark);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 91, 255, 0.3);
+}
+
+.button--secondary {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #FFFFFF;
+}
+
+.button--secondary:hover {
+  background-color: var(--ifm-color-primary-dark);
+  border-color: var(--ifm-color-primary-dark);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 91, 255, 0.3);
 }
