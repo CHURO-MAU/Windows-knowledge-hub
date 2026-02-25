@@ -88,6 +88,15 @@ h1, h2, h3, h4, h5, h6 {
   background-color: rgba(155, 149, 255, 0.12);
 }
 
+/* DocCard grid: ensure proper gap between cards */
+.row--cards {
+  gap: 1rem;
+}
+
+article.col {
+  margin-bottom: 1rem;
+}
+
 /* Buttons: Stripe-style with animation */
 .button {
   font-family: var(--ifm-font-family-base);
